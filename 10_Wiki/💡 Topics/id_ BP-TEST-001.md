@@ -1,5 +1,5 @@
 ---
-id: f6a7bbc0-6358-4d12-b72d-db5d936a922f
+id: b3abf98e-cdf3-46ee-a6c7-e9676e04e054
 category: "[[10_Wiki/💡 Topics]]"
 confidence_score: 0.50
 tags: [따라서]

@@ -1,10 +1,10 @@
 ---
-id: b2bc7f23-1d6d-4993-a150-cc5f7ef072fd
+id: afe7787e-3202-4973-bec8-788d4192f4ef
 category: "[[10_Wiki/💡 Topics]]"
 confidence_score: 0.50
 tags: [따라서]
-last_reinforced: 2026-12-08
-github_commit: "1ed4f26"
+last_reinforced: 2026-12-09
+github_commit: "pending"
 ---
 
 # [[id: BP-TEST-001]]
@@ -28,4 +28,4 @@ github_commit: "1ed4f26"
 ## 🔗 지식 연결 (Graph)
 - **Parent:** [[10_Wiki/💡 Topics]]
 - **Related:** [[id: BP-TEST-001]], [[id: BP-TEST-001]]
-- **Raw Source:** [[00_Raw/2026-12-08/테스트_브레인_팩.md]]
+- **Raw Source:** [[00_Raw/2026-12-09/테스트_브레인_팩.md]]

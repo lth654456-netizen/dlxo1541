@@ -1,10 +1,10 @@
 ---
-id: 118b883d-ce89-405e-bfde-d3c6c14d6b4a
+id: 0f63cce4-d917-45a3-b417-37158a3087ac
 category: "[[10_Wiki/💡 Topics]]"
 confidence_score: 0.50
 tags: [따라서]
 last_reinforced: 2026-12-13
-github_commit: "0032eef"
+github_commit: "pending"
 ---
 
 # [[id: BP-TEST-001]]

@@ -1,10 +1,10 @@
 ---
-id: 212ead82-cee5-4000-8ddb-5206275bc8fe
+id: 45cef5a5-713c-4cfd-ae9f-77beb2a567a4
 category: "[[10_Wiki/💡 Topics]]"
 confidence_score: 0.50
 tags: [강화학습, 머신러닝, AI, 개념]
-last_reinforced: 2026-12-15
-github_commit: "ba9921d"
+last_reinforced: 2026-12-16
+github_commit: "pending"
 ---
 
 # [[강화학습(RL)의 핵심 원리]]
@@ -28,4 +28,4 @@ github_commit: "ba9921d"
 ## 🔗 지식 연결 (Graph)
 - **Parent:** [[10_Wiki/💡 Topics]]
 - **Related:** [[강화학습(RL)의 핵심 원리]], [[강화학습(RL)의 핵심 원리]]
-- **Raw Source:** [[00_Raw/2026-12-15/강화학습_핵심원리.md]]
+- **Raw Source:** [[00_Raw/2026-12-16/강화학습_핵심원리.md]]

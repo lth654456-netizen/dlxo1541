@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "last_updated": "2026-12-18",
-  "total_nodes": 715,
+  "total_nodes": 716,
   "nodes": [
     {
       "id": "31f6c267-d1c2-40ea-aa3e-e29ab43f5f2a",
@@ -8439,6 +8439,19 @@
       ],
       "confidence": 0.5,
       "created_at": "2026-12-18T04:28:45.404093"
+    },
+    {
+      "id": "032dd6e3-43ad-4704-b708-10d7e53e5a39",
+      "title": "id: BP-2026-1297",
+      "category": "Skills",
+      "tags": [
+        "why",
+        "프롬프트",
+        "자동화",
+        "script"
+      ],
+      "confidence": 0.6666666666666666,
+      "created_at": "2026-12-18T04:28:46.812094"
     }
   ],
   "edges": [],
@@ -8456,7 +8469,7 @@
       "color": "#FFE66D"
     },
     "Skills": {
-      "count": 285,
+      "count": 286,
       "color": "#A8E6CF"
     }
   },

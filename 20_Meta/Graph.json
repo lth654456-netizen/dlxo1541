@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "last_updated": "2026-12-18",
-  "total_nodes": 712,
+  "total_nodes": 713,
   "nodes": [
     {
       "id": "31f6c267-d1c2-40ea-aa3e-e29ab43f5f2a",
@@ -8406,6 +8406,16 @@
       ],
       "confidence": 0.5,
       "created_at": "2026-12-18T04:28:41.011380"
+    },
+    {
+      "id": "1265c521-6515-4b60-9e06-ad4f07830deb",
+      "title": "id: BP-TEST-001",
+      "category": "Topics",
+      "tags": [
+        "따라서"
+      ],
+      "confidence": 0.5,
+      "created_at": "2026-12-18T04:28:42.653799"
     }
   ],
   "edges": [],
@@ -8415,7 +8425,7 @@
       "color": "#FF6B6B"
     },
     "Topics": {
-      "count": 428,
+      "count": 429,
       "color": "#4ECDC4"
     },
     "Decisions": {

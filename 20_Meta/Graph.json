@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "last_updated": "2026-12-21",
-  "total_nodes": 731,
+  "last_updated": "2026-12-22",
+  "total_nodes": 732,
   "nodes": [
     {
       "id": "31f6c267-d1c2-40ea-aa3e-e29ab43f5f2a",
@@ -8629,6 +8629,19 @@
       ],
       "confidence": 0.6666666666666666,
       "created_at": "2026-12-21T04:36:23.490529"
+    },
+    {
+      "id": "94c98470-1cc2-4058-b8c2-f9c91df477b9",
+      "title": "강화학습(RL)의 핵심 원리",
+      "category": "Topics",
+      "tags": [
+        "강화학습",
+        "머신러닝",
+        "AI",
+        "개념"
+      ],
+      "confidence": 0.5,
+      "created_at": "2026-12-22T05:54:49.024637"
     }
   ],
   "edges": [],
@@ -8638,7 +8651,7 @@
       "color": "#FF6B6B"
     },
     "Topics": {
-      "count": 439,
+      "count": 440,
       "color": "#4ECDC4"
     },
     "Decisions": {

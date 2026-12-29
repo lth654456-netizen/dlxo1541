@@ -4,7 +4,7 @@ category: "[[10_Wiki/💡 Topics]]"
 confidence_score: 0.50
 tags: [따라서]
 last_reinforced: 2026-12-29
-github_commit: "pending"
+github_commit: "268ec76"
 ---
 
 # [[id: BP-TEST-001]]
